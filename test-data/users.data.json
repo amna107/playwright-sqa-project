@@ -1,0 +1,6 @@
+{
+  "wrongPassword": { "username": "admin", "password": "wrongpass123" },
+  "wrongUsername": { "username": "wronguser", "password": "password" },
+  "empty": { "username": "", "password": "" },
+  "sqlInjection": { "username": "' OR '1'='1", "password": "' OR '1'='1" }
+}

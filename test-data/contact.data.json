@@ -1,0 +1,10 @@
+{
+  "valid": {
+    "name": "Ali Khan",
+    "email": "ali.khan@example.com",
+    "phone": "03001234567",
+    "subject": "Booking enquiry",
+    "message": "I would like to enquire about room availability for next weekend."
+  },
+  "invalidEmail": "invalidEmail"
+}
